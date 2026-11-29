@@ -54,11 +54,11 @@ for ax, (sch, slab) in zip(axes, schemes):
     ax.set_title(slab, loc="left", fontsize=8.5)
 axes[0].set_ylim(0, 780)
 handles, labs = axes[0].get_legend_handles_labels()
-axes[2].set_ylim(0, 2200)      # headroom so the 1664 bar clears the legend zone
-axes[2].legend(handles[:2], labs[:2], frameon=False, fontsize=6, loc="upper right")
 fig.suptitle("Label-source swap on the frozen Hebei-Shandong panel (test target = statistics yields)",
              fontsize=8.5, y=1.0)
-fig.tight_layout()
+fig.tight_layout(rect=[0, 0.06, 1, 1])   # reserve a bottom strip for the legend
+fig.legend(handles[:2], labs[:2], loc="lower center", ncol=2, frameon=False, fontsize=6.5,
+           columnspacing=1.8, handlelength=1.6)
 save(fig, "paper2_figA_labelswap")
 
 # ---------------- Paper2 figB: Zhoukou external + control arm ----------------
