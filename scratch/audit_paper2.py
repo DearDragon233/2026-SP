@@ -101,7 +101,7 @@ ck2("PDS Lushan observed 3930", lv["most_influential"]["observed"], "3930 kg/ha"
 ck2("PDS gap 1861", lv["gap_min_to_rest"], "1861 kg/ha below the mean of the other five")
 ck2("PDS r without Lushan 0.52", lv["most_influential"]["r_without"], "lowered the correlation to r = 0.52 (n = 5)")
 ck2("PDS LOO r falls to 0.52 (limitations)", lv["most_influential"]["r_without"], "falls to 0.52 when the lowest-yielding county-year is omitted")
-ck2("PDS LOO range in abstract/limitations", lv["leave_one_out_r_range"], "dependent on one county-year")
+ck2("PDS LOO sensitivity in conclusions", lv["leave_one_out_r_range"], "sensitive to one observation")
 ck2("ZK county means 7507 to 7543", zc["observed_variance"]["county_mean_range"], "7507 to 7543 kg/ha")
 ck2("ZK 16% between", round(100*zc["observed_variance"]["share_between"]), "16% of the observed variance lies between counties")
 ck2("ZK 84% within", 100 - round(100*zc["observed_variance"]["share_between"]), "remaining 84% is variation between years within a county")
