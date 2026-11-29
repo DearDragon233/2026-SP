@@ -8,7 +8,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[2]; REP = os.path.join(ROOT, "Outputs", "reports")
-OUT = os.path.join(ROOT, "ManageFiles", "Submission_package_Paper2", "Figures")
+OUT = os.path.join(ROOT, "ManageFiles", "Submission_package_PYC", "Figures")
 plt.rcParams.update({"font.family": "sans-serif", "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
                      "font.size": 7.5, "axes.labelsize": 8, "axes.titlesize": 8.5,
                      "xtick.labelsize": 6.8, "ytick.labelsize": 6.8, "legend.fontsize": 6.6,

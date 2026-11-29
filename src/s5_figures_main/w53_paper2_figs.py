@@ -54,7 +54,8 @@ for ax, (sch, slab) in zip(axes, schemes):
     ax.set_title(slab, loc="left", fontsize=8.5)
 axes[0].set_ylim(0, 780)
 handles, labs = axes[0].get_legend_handles_labels()
-axes[2].legend(handles[:2], labs[:2], frameon=False, fontsize=6, loc="upper left")
+axes[2].set_ylim(0, 2200)      # headroom so the 1664 bar clears the legend zone
+axes[2].legend(handles[:2], labs[:2], frameon=False, fontsize=6, loc="upper right")
 fig.suptitle("Label-source swap on the frozen Hebei-Shandong panel (test target = statistics yields)",
              fontsize=8.5, y=1.0)
 fig.tight_layout()
@@ -74,8 +75,8 @@ for gi, (L, lcol) in enumerate([("statistics", OK["blue"]), ("remote", OK["red"]
         axes[0].text(xi, v + 14, f"{v:.0f}", ha="center", fontsize=5.6)
 axes[0].set_xticks(xt); axes[0].set_xticklabels(["Training mean", "Ridge", "Random forest"], fontsize=6.2)
 axes[0].set_ylabel("MAE (kg/ha)")
-axes[0].set_title("(a) Zhoukou external test (n=19, full features)", loc="left", fontweight="bold")
-axes[0].legend(frameon=False, fontsize=6, loc="upper left")
+axes[0].set_title("(a) Zhoukou external test\n(n = 19, full features)", loc="left", fontweight="bold")
+axes[0].legend(frameon=False, fontsize=6, loc="upper right")
 
 # control arm: remote RF full vs no-shared-precip
 cfg = ["full_features", "no_shared_precip"]
@@ -87,7 +88,7 @@ bars = ax2.bar(cfg_lab, vals, 0.5, color=[OK["red"], OK["red"]], alpha=0.9)
 for xi, v in zip(cfg_lab, vals):
     ax2.text(xi, v + 12, f"{v:.0f}", ha="center", fontsize=6.5)
 ax2.set_ylabel("Remote-trained RF, MAE (kg/ha)")
-ax2.set_title("(b) Control: drop satellite-shared precip inputs", loc="left", fontweight="bold")
+ax2.set_title("(b) Control: drop\nsatellite-shared precip inputs", loc="left", fontweight="bold")
 ax2.set_ylim(0, 1900)
 ax2.annotate("transfer skill persists", xy=(1, 408.9), xytext=(0.42, 1200), fontsize=6.5,
              arrowprops=dict(arrowstyle="->", lw=0.7, color="#666666"))
@@ -115,4 +116,16 @@ ax.set_title("Satellite-yield pattern correlation\nbetween years (pairwise, n = 
 cb = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.03); cb.set_label("Pearson r", fontsize=6.5)
 fig.tight_layout()
 save(fig, "paper2_figC_sixyear_matrix")
-print("paper2 figures done")
+
+# ---------------- copy into the submission package under final names ----------------
+import shutil
+PACK = os.path.join(ROOT, "ManageFiles", "Submission_package_PYC", "Figures")
+os.makedirs(PACK, exist_ok=True)
+for src_name, pkg_name in [("paper2_figA_labelswap", "Figure2_labelswap"),
+                           ("paper2_figB_zhoukou_control", "Figure2b_control"),
+                           ("paper2_figC_sixyear_matrix", "Figure5_sixyear_matrix")]:
+    for ext in ("png", "pdf"):
+        s = os.path.join(OUT, src_name + "." + ext)
+        if os.path.exists(s):
+            shutil.copy2(s, os.path.join(PACK, pkg_name + "." + ext))
+print("copied figA/figB/figC ->", PACK)

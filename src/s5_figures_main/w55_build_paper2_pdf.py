@@ -6,7 +6,7 @@ from pathlib import Path
 
 import pymupdf as fitz
 
-PACKAGE = Path(__file__).resolve().parents[2] / "ManageFiles" / "Submission_package_Paper2"
+PACKAGE = Path(__file__).resolve().parents[2] / "ManageFiles" / "Submission_package_PYC"
 SRC = PACKAGE / "Manuscript_source.md"
 OUT = PACKAGE / "Manuscript_Agronomy_format.pdf"
 FIGDIR = PACKAGE / "Figures"

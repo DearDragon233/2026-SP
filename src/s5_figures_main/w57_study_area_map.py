@@ -19,7 +19,7 @@ import matplotlib.patheffects as pe
 
 ROOT = r"D:\2026-SP"
 REP = os.path.join(ROOT, "Outputs", "reports")
-OUT = os.path.join(ROOT, "ManageFiles", "Submission_package_Paper2", "figures")
+OUT = os.path.join(ROOT, "ManageFiles", "Submission_package_PYC", "Figures")
 os.makedirs(OUT, exist_ok=True)
 NL = chr(10)
 MM = 1 / 25.4
