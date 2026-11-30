@@ -31,7 +31,7 @@ Correspondence email: jiangshan.bio@gmail.com (ORCID: 0000-0002-2822-831X)
 winter wheat; county yield; transfer validation; training-mean baseline; yield label source; level and pattern decomposition
 
 ## Word count
-Abstract: 189 words. Main text: 3,832 words, excluding table cells and back matter.
+Abstract: 183 words. Main text: 3,832 words, excluding table cells and back matter.
 
 ## Figures
 Five main figures are supplied as PNG files. Figure 2b is an additional control figure.
