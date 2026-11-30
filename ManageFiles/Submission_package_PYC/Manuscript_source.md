@@ -1,14 +1,15 @@
 # Level and Pattern in Transferred County Wheat Yield Models: Weather Features, Training Labels and a Training-Mean Baseline Across Three North China Regions
 
-**Yucheng Peng 1, Yangyi Liang 1, Xiaotong Shang 1 and Xihao Lin 1**
+**Yucheng Peng 1, Yangyi Liang 1, Xiaotong Shang 1, Xihao Lin 1 and Shan Jiang 2,***
 
 1 College of Future Technology, China Agricultural University, Beijing 100193, China
+2 National Nanfan Research Institute, Chinese Academy of Agricultural Sciences, Sanya 572000, China
 
-Corresponding author:
+Corresponding author: Shan Jiang
 
-Corresponding affiliation:
+Corresponding affiliation: National Nanfan Research Institute, Chinese Academy of Agricultural Sciences, Sanya 572000, China
 
-Correspondence email:
+Correspondence email: jiangshan.bio@gmail.com (ORCID: 0000-0002-2822-831X)
 
 
 ---

@@ -12,8 +12,8 @@ The manuscript shows why county yield transfer studies should report regional le
 
 Yours sincerely,
 
-[Corresponding author to be confirmed]
+Shan Jiang
 
-[Corresponding affiliation to be confirmed]
+National Nanfan Research Institute, Chinese Academy of Agricultural Sciences, Sanya 572000, China
 
-[Correspondence email to be confirmed]
+jiangshan.bio@gmail.com
